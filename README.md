@@ -1,2 +1,2 @@
-# if you want the files for the game go to releases and it propably works only on windows though you can try on other system.
-# btw i won't use ai to help me create this.
+# to set up you just need to unzip the file and there will be a tanks1.exe file
+# btw i won't use ai to help me create this
